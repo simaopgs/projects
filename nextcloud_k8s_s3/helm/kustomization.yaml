@@ -1,0 +1,9 @@
+resources:
+  - namespace.yaml
+
+helmCharts:
+- name: owncloud
+  includeCRDs: false
+  releaseName: owncloud
+  version: 0.8.0
+  repo: https://owncloud-docker.github.io/helm-charts
